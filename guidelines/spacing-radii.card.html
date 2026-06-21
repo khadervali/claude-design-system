@@ -1,0 +1,21 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Radii" subtitle="xs (6) → 2xl (30) → pill. Cards use xl (24), buttons pill." -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;padding:22px;background:var(--paper);font-family:var(--font-sans)}
+  .row{display:flex;gap:16px;align-items:flex-start}
+  .col{text-align:center}
+  .box{width:72px;height:64px;background:var(--paper-bright);border:1px solid var(--ink-200);box-shadow:var(--shadow-sm)}
+  .lab{font-size:11px;color:var(--text-muted);margin-top:8px}
+  .lab b{display:block;color:var(--text-primary)}
+</style></head>
+<body>
+  <div class="row">
+    <div class="col"><div class="box" style="border-radius:var(--radius-xs)"></div><div class="lab"><b>xs</b>6</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-sm)"></div><div class="lab"><b>sm</b>10</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-md)"></div><div class="lab"><b>md</b>14</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-lg)"></div><div class="lab"><b>lg</b>18</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-xl)"></div><div class="lab"><b>xl</b>24</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-2xl)"></div><div class="lab"><b>2xl</b>30</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-pill)"></div><div class="lab"><b>pill</b>980</div></div>
+  </div>
+</body></html>
